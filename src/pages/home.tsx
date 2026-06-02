@@ -100,7 +100,7 @@ export default function Home() {
 
   const faqs = [
     { q: 'Are you Gas Safe registered?', a: 'Yes, absolutely. All our engineers are fully qualified and on the Gas Safe Register. Your safety is our number one priority.' },
-    { q: 'What is your call-out charge for breakdowns?', a: 'We have a standard call-out and diagnosis fee of £60. This covers the first hour of work. We will always provide you with a full quote for any required repairs before carrying out further work.' },
+    { q: 'What is your call-out charge for breakdowns?', a: 'We don\'t charge a call-out fee or a separate diagnosis fee — our same-day repair is a fixed £99 (£110 at weekends), with parts only charged if a replacement is genuinely needed. You\'ll always have a clear price before any further work goes ahead.' },
     { q: 'How often should I get my boiler serviced?', a: 'We recommend an annual boiler service to ensure it is running safely and efficiently. This can prevent costly breakdowns and prolong the life of your boiler.' },
     { q: 'What payment methods do you accept?', a: 'We accept bank transfers, cash, and all major credit and debit cards.' },
   ];
